@@ -1,0 +1,13 @@
+pyttsx3
+gTTS
+edge-tts
+SpeechRecognition
+PyAudio
+vosk
+faster-whisper
+numpy
+scipy
+matplotlib
+librosa
+soundfile
+sounddevice
